@@ -1,0 +1,9 @@
+body {
+  font-family: roboto, sans-serif;}
+
+nav {
+  background-color: #0fcb9c;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
